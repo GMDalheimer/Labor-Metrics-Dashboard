@@ -1332,7 +1332,7 @@ FR,2021,hours_week,35.69
 FR,2022,hours_week,35.9
 FR,2023,hours_week,35.66
 FR,2024,hours_week,35.49
-FR,2025,hours_week,35.71
+FR,2025,hours_week,35.35
 GH,2006,hours_week,40.18
 GH,2013,hours_week,41.22
 GH,2015,hours_week,35.06
@@ -1566,6 +1566,7 @@ ME,2021,hours_week,43.31
 ME,2022,hours_week,44.35
 ME,2023,hours_week,43.49
 ME,2024,hours_week,42.86
+ME,2025,hours_week,41.95
 MK,2006,hours_week,43.35
 MK,2007,hours_week,42.61
 MK,2008,hours_week,42.58
@@ -2279,7 +2280,7 @@ FR,2021,hours_week_c,36.78
 FR,2022,hours_week_c,37.05
 FR,2023,hours_week_c,36.83
 FR,2024,hours_week_c,36.62
-FR,2025,hours_week_c,36.64
+FR,2025,hours_week_c,36.48
 GH,2006,hours_week_c,42.51
 GH,2013,hours_week_c,44.51
 GH,2015,hours_week_c,36.42
@@ -2513,6 +2514,7 @@ ME,2021,hours_week_c,45.91
 ME,2022,hours_week_c,45.52
 ME,2023,hours_week_c,45.48
 ME,2024,hours_week_c,43.62
+ME,2025,hours_week_c,42.98
 MK,2006,hours_week_c,44.31
 MK,2007,hours_week_c,44.03
 MK,2008,hours_week_c,43.85
@@ -3088,7 +3090,7 @@ FR,2021,ilo_earnings_c_ppp,2845.1
 FR,2022,ilo_earnings_c_ppp,3040.7
 FR,2023,ilo_earnings_c_ppp,3222.4
 FR,2024,ilo_earnings_c_ppp,3334.4
-FR,2025,ilo_earnings_c_ppp,7602.2
+FR,2025,ilo_earnings_c_ppp,3409.4
 GH,2013,ilo_earnings_c_ppp,411
 GH,2015,ilo_earnings_c_ppp,730.42
 GH,2017,ilo_earnings_c_ppp,346.76
@@ -3399,7 +3401,6 @@ SK,2023,ilo_earnings_c_ppp,2433.6
 SK,2024,ilo_earnings_c_ppp,2423.8
 SK,2025,ilo_earnings_c_ppp,3806.8
 TN,2019,ilo_earnings_c_ppp,701.91
-TR,2009,ilo_earnings_c_ppp,745.53
 TR,2010,ilo_earnings_c_ppp,773.08
 TR,2011,ilo_earnings_c_ppp,829.12
 TR,2012,ilo_earnings_c_ppp,851.3
@@ -3686,7 +3687,7 @@ FR,2021,ilo_earnings_c_usd,2665.6
 FR,2022,ilo_earnings_c_usd,2383.1
 FR,2023,ilo_earnings_c_usd,2506.8
 FR,2024,ilo_earnings_c_usd,2587.6
-FR,2025,ilo_earnings_c_usd,6292.6
+FR,2025,ilo_earnings_c_usd,2822
 GH,2013,ilo_earnings_c_usd,194.99
 GH,2015,ilo_earnings_c_usd,259.12
 GH,2017,ilo_earnings_c_usd,136.24
@@ -3997,7 +3998,6 @@ SK,2023,ilo_earnings_c_usd,1423.9
 SK,2024,ilo_earnings_c_usd,1430.7
 SK,2025,ilo_earnings_c_usd,2433.7
 TN,2019,ilo_earnings_c_usd,196.19
-TR,2009,ilo_earnings_c_usd,522.21
 TR,2010,ilo_earnings_c_usd,573.33
 TR,2011,ilo_earnings_c_usd,568.4
 TR,2012,ilo_earnings_c_usd,583.24
@@ -4294,6 +4294,7 @@ EG,2021,ilo_earnings_ppp,707.95
 EG,2022,ilo_earnings_ppp,747.03
 EG,2023,ilo_earnings_ppp,697.05
 EG,2024,ilo_earnings_ppp,712.56
+EG,2025,ilo_earnings_ppp,815.94
 EL,2007,ilo_earnings_ppp,1248.6
 EL,2008,ilo_earnings_ppp,1315.3
 EL,2009,ilo_earnings_ppp,1368.9
@@ -4378,7 +4379,7 @@ FR,2021,ilo_earnings_ppp,2506.7
 FR,2022,ilo_earnings_ppp,2724.4
 FR,2023,ilo_earnings_ppp,2939.6
 FR,2024,ilo_earnings_ppp,3064.4
-FR,2025,ilo_earnings_ppp,6069.1
+FR,2025,ilo_earnings_ppp,3083.6
 GH,2013,ilo_earnings_ppp,665.67
 GH,2015,ilo_earnings_ppp,679.62
 GH,2017,ilo_earnings_ppp,496.94
@@ -4824,7 +4825,6 @@ SK,2023,ilo_earnings_ppp,2390.4
 SK,2024,ilo_earnings_ppp,2450.7
 SK,2025,ilo_earnings_ppp,3904.5
 TN,2019,ilo_earnings_ppp,901.81
-TR,2009,ilo_earnings_ppp,883.06
 TR,2010,ilo_earnings_ppp,928.21
 TR,2011,ilo_earnings_ppp,996.45
 TR,2012,ilo_earnings_ppp,1045.4
@@ -5131,6 +5131,7 @@ EG,2021,ilo_earnings_usd,186.19
 EG,2022,ilo_earnings_usd,169.17
 EG,2023,ilo_earnings_usd,126.99
 EG,2024,ilo_earnings_usd,109.35
+EG,2025,ilo_earnings_usd,127.99
 EL,2007,ilo_earnings_usd,1334.1
 EL,2008,ilo_earnings_usd,1485.6
 EL,2009,ilo_earnings_usd,1470.5
@@ -5215,7 +5216,7 @@ FR,2021,ilo_earnings_usd,2348.6
 FR,2022,ilo_earnings_usd,2135.3
 FR,2023,ilo_earnings_usd,2286.8
 FR,2024,ilo_earnings_usd,2378
-FR,2025,ilo_earnings_usd,5023.6
+FR,2025,ilo_earnings_usd,2552.4
 GH,2013,ilo_earnings_usd,315.82
 GH,2015,ilo_earnings_usd,241.1
 GH,2017,ilo_earnings_usd,195.24
@@ -5661,7 +5662,6 @@ SK,2023,ilo_earnings_usd,1398.6
 SK,2024,ilo_earnings_usd,1446.5
 SK,2025,ilo_earnings_usd,2496.1
 TN,2019,ilo_earnings_usd,252.07
-TR,2009,ilo_earnings_usd,618.55
 TR,2010,ilo_earnings_usd,688.38
 TR,2011,ilo_earnings_usd,683.12
 TR,2012,ilo_earnings_usd,716.19
@@ -11539,9 +11539,9 @@ CH,2019,rlp_index_hw,105.55
 CH,2020,rlp_index_hw,107.16
 CH,2021,rlp_index_hw,110.58
 CH,2022,rlp_index_hw,112.52
-CH,2023,rlp_index_hw,111.48
-CH,2024,rlp_index_hw,112.88
-CH,2025,rlp_index_hw,114.75
+CH,2023,rlp_index_hw,111.67
+CH,2024,rlp_index_hw,113.21
+CH,2025,rlp_index_hw,115.44
 CY,2000,rlp_index_hw,86.657
 CY,2001,rlp_index_hw,87.067
 CY,2002,rlp_index_hw,89.73
@@ -12053,9 +12053,9 @@ MT,2019,rlp_index_hw,97.869
 MT,2020,rlp_index_hw,99.223
 MT,2021,rlp_index_hw,108.88
 MT,2022,rlp_index_hw,107.52
-MT,2023,rlp_index_hw,107.4
-MT,2024,rlp_index_hw,108.99
-MT,2025,rlp_index_hw,108.62
+MT,2023,rlp_index_hw,107.37
+MT,2024,rlp_index_hw,108.97
+MT,2025,rlp_index_hw,108.64
 NL,2000,rlp_index_hw,87.071
 NL,2001,rlp_index_hw,87.954
 NL,2002,rlp_index_hw,88.622
@@ -12133,7 +12133,7 @@ PL,2021,rlp_index_hw,116.36
 PL,2022,rlp_index_hw,121.75
 PL,2023,rlp_index_hw,122.72
 PL,2024,rlp_index_hw,128.98
-PL,2025,rlp_index_hw,134.59
+PL,2025,rlp_index_hw,134.16
 PT,2000,rlp_index_hw,86.2
 PT,2001,rlp_index_hw,87.118
 PT,2002,rlp_index_hw,87.772
@@ -12237,7 +12237,7 @@ SE,2021,rlp_index_hw,106.69
 SE,2022,rlp_index_hw,104.77
 SE,2023,rlp_index_hw,103.47
 SE,2024,rlp_index_hw,105.98
-SE,2025,rlp_index_hw,108.49
+SE,2025,rlp_index_hw,108.65
 SI,2000,rlp_index_hw,76.571
 SI,2001,rlp_index_hw,78.946
 SI,2002,rlp_index_hw,79.293
@@ -12407,9 +12407,9 @@ CH,2019,rlp_index_per,103.7
 CH,2020,rlp_index_per,101.87
 CH,2021,rlp_index_per,107.48
 CH,2022,rlp_index_per,109.63
-CH,2023,rlp_index_per,108.07
-CH,2024,rlp_index_per,108.78
-CH,2025,rlp_index_per,109.72
+CH,2023,rlp_index_per,108.25
+CH,2024,rlp_index_per,109.12
+CH,2025,rlp_index_per,110.45
 CY,2000,rlp_index_per,91.503
 CY,2001,rlp_index_per,93.106
 CY,2002,rlp_index_per,94.594
@@ -12935,7 +12935,7 @@ MT,2009,rlp_index_per,84.726
 MT,2010,rlp_index_per,89.8
 MT,2011,rlp_index_per,88.525
 MT,2012,rlp_index_per,90.272
-MT,2013,rlp_index_per,91.843
+MT,2013,rlp_index_per,91.844
 MT,2014,rlp_index_per,94.947
 MT,2015,rlp_index_per,100
 MT,2016,rlp_index_per,98.392
@@ -12945,8 +12945,8 @@ MT,2019,rlp_index_per,104.36
 MT,2020,rlp_index_per,97.585
 MT,2021,rlp_index_per,107.5
 MT,2022,rlp_index_per,106.47
-MT,2023,rlp_index_per,106.55
-MT,2024,rlp_index_per,106.96
+MT,2023,rlp_index_per,106.51
+MT,2024,rlp_index_per,106.93
 MT,2025,rlp_index_per,107.74
 NL,2000,rlp_index_per,89.195
 NL,2001,rlp_index_per,89.492
@@ -13025,7 +13025,7 @@ PL,2021,rlp_index_per,116.29
 PL,2022,rlp_index_per,121.04
 PL,2023,rlp_index_per,121.22
 PL,2024,rlp_index_per,125.94
-PL,2025,rlp_index_per,130.67
+PL,2025,rlp_index_per,130.49
 PT,2000,rlp_index_per,88.601
 PT,2001,rlp_index_per,88.77
 PT,2002,rlp_index_per,89.109
@@ -13129,7 +13129,7 @@ SE,2021,rlp_index_per,104.82
 SE,2022,rlp_index_per,102.55
 SE,2023,rlp_index_per,101.11
 SE,2024,rlp_index_per,103.4
-SE,2025,rlp_index_per,104.94
+SE,2025,rlp_index_per,105.14
 SI,2000,rlp_index_per,77.603
 SI,2001,rlp_index_per,79.344
 SI,2002,rlp_index_per,80.836
@@ -14072,9 +14072,9 @@ CH,2019,ulc_index_hw,99.141
 CH,2020,ulc_index_hw,99.794
 CH,2021,ulc_index_hw,98.308
 CH,2022,ulc_index_hw,100.5
-CH,2023,ulc_index_hw,103.41
-CH,2024,ulc_index_hw,104.96
-CH,2025,ulc_index_hw,104.66
+CH,2023,ulc_index_hw,103.24
+CH,2024,ulc_index_hw,104.75
+CH,2025,ulc_index_hw,104.02
 CY,2000,ulc_index_hw,82.275
 CY,2001,ulc_index_hw,84.326
 CY,2002,ulc_index_hw,86.483
@@ -14586,9 +14586,9 @@ MT,2019,ulc_index_hw,114.09
 MT,2020,ulc_index_hw,122.8
 MT,2021,ulc_index_hw,117.72
 MT,2022,ulc_index_hw,127.24
-MT,2023,ulc_index_hw,129.71
-MT,2024,ulc_index_hw,139.25
-MT,2025,ulc_index_hw,144.1
+MT,2023,ulc_index_hw,129.62
+MT,2024,ulc_index_hw,139.31
+MT,2025,ulc_index_hw,144.15
 NL,2000,ulc_index_hw,79.865
 NL,2001,ulc_index_hw,81.637
 NL,2002,ulc_index_hw,85.223
@@ -14666,7 +14666,7 @@ PL,2021,ulc_index_hw,119.26
 PL,2022,ulc_index_hw,128.93
 PL,2023,ulc_index_hw,146.87
 PL,2024,ulc_index_hw,159.31
-PL,2025,ulc_index_hw,165.65
+PL,2025,ulc_index_hw,165.57
 PT,2000,ulc_index_hw,86.82
 PT,2001,ulc_index_hw,89.983
 PT,2002,ulc_index_hw,92.797
@@ -14770,7 +14770,7 @@ SE,2021,ulc_index_hw,113.77
 SE,2022,ulc_index_hw,118.69
 SE,2023,ulc_index_hw,126.62
 SE,2024,ulc_index_hw,129.84
-SE,2025,ulc_index_hw,129.28
+SE,2025,ulc_index_hw,129.03
 SI,2000,ulc_index_hw,68.049
 SI,2001,ulc_index_hw,74.704
 SI,2002,ulc_index_hw,78.611
@@ -14940,9 +14940,9 @@ CH,2019,ulc_index_per,99.139
 CH,2020,ulc_index_per,99.645
 CH,2021,ulc_index_per,98.274
 CH,2022,ulc_index_per,100.59
-CH,2023,ulc_index_per,103.43
-CH,2024,ulc_index_per,105.36
-CH,2025,ulc_index_per,105.16
+CH,2023,ulc_index_per,103.25
+CH,2024,ulc_index_per,105.15
+CH,2025,ulc_index_per,104.52
 CY,2000,ulc_index_per,77.969
 CY,2001,ulc_index_per,79.499
 CY,2002,ulc_index_per,82.019
@@ -15435,7 +15435,7 @@ MT,2000,ulc_index_per,75.06
 MT,2001,ulc_index_per,81.206
 MT,2002,ulc_index_per,82.458
 MT,2003,ulc_index_per,83.485
-MT,2004,ulc_index_per,85.334
+MT,2004,ulc_index_per,85.335
 MT,2005,ulc_index_per,85.352
 MT,2006,ulc_index_per,88.823
 MT,2007,ulc_index_per,88.964
@@ -15454,9 +15454,9 @@ MT,2019,ulc_index_per,115.11
 MT,2020,ulc_index_per,124.84
 MT,2021,ulc_index_per,119.42
 MT,2022,ulc_index_per,128.24
-MT,2023,ulc_index_per,131.53
-MT,2024,ulc_index_per,141.51
-MT,2025,ulc_index_per,146.49
+MT,2023,ulc_index_per,131.44
+MT,2024,ulc_index_per,141.58
+MT,2025,ulc_index_per,146.54
 NL,2000,ulc_index_per,80.68
 NL,2001,ulc_index_per,82.77
 NL,2002,ulc_index_per,86.661
@@ -15534,7 +15534,7 @@ PL,2021,ulc_index_per,118.8
 PL,2022,ulc_index_per,128.18
 PL,2023,ulc_index_per,146.38
 PL,2024,ulc_index_per,159.16
-PL,2025,ulc_index_per,165.56
+PL,2025,ulc_index_per,165.51
 PT,2000,ulc_index_per,85.214
 PT,2001,ulc_index_per,88.603
 PT,2002,ulc_index_per,91.41
@@ -15638,7 +15638,7 @@ SE,2021,ulc_index_per,114.56
 SE,2022,ulc_index_per,119.49
 SE,2023,ulc_index_per,127.6
 SE,2024,ulc_index_per,130.84
-SE,2025,ulc_index_per,130.48
+SE,2025,ulc_index_per,130.23
 SI,2000,ulc_index_per,65.604
 SI,2001,ulc_index_per,71.593
 SI,2002,ulc_index_per,76.103
